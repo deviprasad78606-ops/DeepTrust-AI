@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeepTrust AI</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+/* Animated Background */
+
+body{
+    background:linear-gradient(-45deg,#0d1b52,#142b7a,#4c6ef5,#00b4d8);
+    background-size:400% 400%;
+    animation:gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Header */
+
+header{
+    background:rgba(13,27,82,0.9);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:45px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 20px #00d4ff,
+                    0 0 40px #00d4ff;
+    }
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Navigation */
+
+nav{
+    background:#142b7a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+nav a:hover{
+    color:#ffcc00;
+    transform:scale(1.1);
+}
+
+/* Hero */
+
+.hero{
+    background:white;
+    text-align:center;
+    padding:60px;
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero h2{
+    color:#0d1b52;
+    margin-bottom:10px;
+}
+
+/* Container */
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:30px;
+}
+
+/* Upload & Result */
+
+.upload-box,
+.result-box{
+    background:white;
+    width:400px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+    animation:floatBox 3s ease-in-out infinite;
+}
+
+@keyframes floatBox{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+.upload-box h2,
+.result-box h2{
+    color:#0d1b52;
+    margin-bottom:15px;
+}
+
+input[type=file]{
+    width:100%;
+    padding:10px;
+    margin-bottom:20px;
+}
+
+/* Button */
+
+button{
+    width:100%;
+    padding:12px;
+    background:#4c6ef5;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    animation:pulse 2s infinite;
+}
+
+button:hover{
+    background:#3558d6;
+}
+
+@keyframes pulse{
+    0%{
+        box-shadow:0 0 0 0 rgba(76,110,245,0.7);
+    }
+    70%{
+        box-shadow:0 0 0 15px rgba(76,110,245,0);
+    }
+    100%{
+        box-shadow:0 0 0 0 rgba(76,110,245,0);
+    }
+}
+
+/* Risk Badge */
+
+.high-risk{
+    background:red;
+    color:white;
+    padding:8px 15px;
+    border-radius:5px;
+    animation:flash 1s infinite;
+}
+
+@keyframes flash{
+    0%{opacity:1;}
+    50%{opacity:0.5;}
+    100%{opacity:1;}
+}
+
+/* Warning Box */
+
+.warning-box{
+    width:90%;
+    margin:auto;
+    background:#fff3cd;
+    padding:25px;
+    border-left:6px solid orange;
+    border-radius:10px;
+    animation:warningGlow 2s infinite;
+}
+
+@keyframes warningGlow{
+    0%{border-left-color:orange;}
+    50%{border-left-color:red;}
+    100%{border-left-color:orange;}
+}
+
+/* Features */
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card h3{
+    color:#0d1b52;
+    margin-bottom:10px;
+}
+
+/* Awareness */
+
+.awareness{
+    background:white;
+    margin:20px;
+    padding:30px;
+    border-radius:10px;
+}
+
+.awareness h2{
+    color:#0d1b52;
+    margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+    background:#0d1b52;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    animation:slideUp 2s ease;
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DeepTrust AI</h1>
+    <p>Multi-Platform Deepfake Verification & Cybersecurity Awareness System</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Image Detection</a>
+    <a href="#">Video Detection</a>
+    <a href="#">Awareness</a>
+    <a href="#">About</a>
+</nav>
+
+<section class="hero">
+    <h2>Verify Before Sharing</h2>
+    <p>Detect Deepfakes and Protect Yourself from Online Scams</p>
+</section>
+
+<div class="container">
+
+    <div class="upload-box">
+        <h2>Image Deepfake Detection</h2>
+
+        <form>
+            <input type="file" accept="image/*">
+            <button type="submit">Detect Deepfake</button>
+        </form>
+    </div>
+
+    <div class="result-box">
+        <h2>Detection Result</h2>
+
+        <p><strong>Prediction:</strong> FAKE</p>
+        <p><strong>Authenticity Score:</strong> 18%</p>
+        <p><strong>Risk Level:</strong></p>
+
+        <span class="high-risk">HIGH</span>
+    </div>
+
+</div>
+
+<div class="warning-box">
+    <h2>Cybersecurity Warning</h2>
+
+    <ul>
+        <li>This media may be manipulated using AI.</li>
+        <li>Verify before sharing.</li>
+        <li>Cross-check information with trusted sources.</li>
+        <li>Beware of scams and impersonation attacks.</li>
+    </ul>
+</div>
+
+<section class="features">
+
+    <div class="card">
+        <h3>Image Detection</h3>
+        <p>Detect manipulated images using AI.</p>
+    </div>
+
+    <div class="card">
+        <h3>Video Detection</h3>
+        <p>Analyze suspicious video frames.</p>
+    </div>
+
+    <div class="card">
+        <h3>Authenticity Score</h3>
+        <p>Confidence-based prediction system.</p>
+    </div>
+
+    <div class="card">
+        <h3>Awareness Module</h3>
+        <p>Learn about deepfake risks and safety.</p>
+    </div>
+
+</section>
+
+<section class="awareness">
+    <h2>Deepfake Awareness Module</h2>
+
+    <ul>
+        <li>What are Deepfakes?</li>
+        <li>Deepfake Risks and Threats</li>
+        <li>Social Engineering Awareness</li>
+        <li>Identity Theft Prevention</li>
+        <li>Safe Sharing Guidelines</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 DeepTrust AI</p>
+</footer>
+
+</body>
+</html>
